@@ -1,0 +1,8 @@
+[package]
+name = "inferx"
+version = "0.0.1"
+edition = "2024"
+description = "Rust based LLM inference engine for generic models on various platforms, including CPU and GPU."
+license = "MIT OR Apache-2.0"
+
+[dependencies]
